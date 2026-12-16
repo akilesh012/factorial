@@ -13,4 +13,9 @@ public class FactorialTest {
     void testFactorialOf3() {
         assertEquals(6, Factorial.calculate(3));
     }
+
+    @Test
+    void testFactorialOf4() {
+        assertEquals(24, Factorial.calculate(4));
+    }
 }
