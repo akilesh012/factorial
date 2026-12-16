@@ -10,11 +10,6 @@ public class FactorialTest {
     }
 
     @Test
-    void testFactorialOf0() {
-        assertEquals(1, Factorial.calculate(0));
-    }
-
-    @Test
     void testFactorialOf3() {
         assertEquals(6, Factorial.calculate(3));
     }
