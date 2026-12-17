@@ -18,4 +18,8 @@ public class FactorialTest {
     void testFactorialOf4() {
         assertEquals(24, Factorial.calculate(4));
     }
+    @Test
+    void testFactorialOf6() {
+        assertEquals(720, Factorial.calculate(6));
+    }
 }
